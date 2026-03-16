@@ -1,0 +1,58 @@
+2026-03-14 13:36:42,158 [cls][seed=0] epoch=0 best_score=0.5618
+2026-03-14 14:02:08,025 [cls][seed=0] epoch=1 best_score=0.6462
+2026-03-14 14:27:10,836 [cls][seed=0] epoch=2 best_score=0.6462
+2026-03-14 14:53:15,532 [cls][seed=0] epoch=3 best_score=0.6583
+2026-03-14 15:18:56,023 [cls][seed=0] epoch=4 best_score=0.7352
+2026-03-14 15:44:06,143 [cls][seed=0] epoch=5 best_score=0.7352
+2026-03-14 16:10:04,346 [cls][seed=0] epoch=6 best_score=0.7352
+2026-03-14 16:35:20,574 [cls][seed=0] epoch=7 best_score=0.7352
+2026-03-14 17:00:55,787 [cls][seed=0] epoch=8 best_score=0.7352
+2026-03-14 17:26:31,747 [cls][seed=0] epoch=9 best_score=0.7352
+2026-03-14 17:52:08,529 [cls][seed=0] epoch=10 best_score=0.7352
+2026-03-14 18:17:55,232 [cls][seed=0] epoch=11 best_score=0.7352
+2026-03-14 18:43:54,258 [cls][seed=0] epoch=12 best_score=0.7352
+2026-03-14 19:10:04,820 [cls][seed=0] epoch=13 best_score=0.7352
+2026-03-14 19:36:13,181 [cls][seed=0] epoch=14 best_score=0.7352
+2026-03-14 20:02:15,450 [cls][seed=0] epoch=15 best_score=0.7352
+2026-03-14 20:28:10,420 [cls][seed=0] epoch=16 best_score=0.7352
+2026-03-14 20:53:52,760 [cls][seed=0] epoch=17 best_score=0.7352
+2026-03-14 21:19:23,046 [cls][seed=0] epoch=18 best_score=0.7352
+2026-03-14 21:45:00,359 [cls][seed=0] epoch=19 best_score=0.7352
+2026-03-14 22:10:22,656 [cls][seed=0] epoch=20 best_score=0.7352
+2026-03-14 22:35:58,844 [cls][seed=0] epoch=21 best_score=0.7352
+2026-03-14 23:01:35,575 [cls][seed=0] epoch=22 best_score=0.7352
+2026-03-14 23:27:07,964 [cls][seed=0] epoch=23 best_score=0.7352
+2026-03-14 23:52:49,031 [cls][seed=0] epoch=24 best_score=0.7352
+2026-03-15 00:18:10,732 [cls][seed=0] epoch=25 best_score=0.7352
+2026-03-15 00:43:39,663 [cls][seed=0] epoch=26 best_score=0.7352
+2026-03-15 01:09:19,776 [cls][seed=0] epoch=27 best_score=0.7352
+2026-03-15 01:34:41,100 [cls][seed=0] epoch=28 best_score=0.7352
+2026-03-15 02:00:17,325 [cls][seed=0] epoch=29 best_score=0.7352
+2026-03-15 02:25:48,658 [tune][seed=0] epoch=0 best_score=0.4992
+2026-03-15 02:48:36,850 [tune][seed=0] epoch=1 best_score=0.5766
+2026-03-15 03:11:06,116 [tune][seed=0] epoch=2 best_score=0.6203
+2026-03-15 07:26:25,182 No such comm target registered: SparkMonitor
+2026-03-15 07:26:25,185 No such comm target registered: SparkMonitor
+2026-03-15 07:26:29,547 No such comm target registered: SparkMonitor
+2026-03-15 07:26:29,550 No such comm target registered: SparkMonitor
+2026-03-15 07:26:30,311 No such comm target registered: SparkMonitor
+2026-03-15 08:08:53,871 [tune][seed=0] epoch=0 best_score=0.5413
+2026-03-15 08:32:59,624 [tune][seed=0] epoch=1 best_score=0.5662
+2026-03-15 08:56:01,911 [tune][seed=0] epoch=2 best_score=0.6382
+2026-03-15 09:19:44,102 [tune][seed=0] epoch=3 best_score=0.6382
+2026-03-15 09:43:00,527 [tune][seed=0] epoch=4 best_score=0.6677
+2026-03-15 10:05:48,326 [tune][seed=0] epoch=5 best_score=0.6780
+2026-03-15 10:28:52,744 [tune][seed=0] epoch=6 best_score=0.6780
+2026-03-15 10:51:41,215 [tune][seed=0] epoch=7 best_score=0.6780
+2026-03-15 11:14:34,606 [tune][seed=0] epoch=8 best_score=0.6780
+2026-03-15 11:37:34,096 [tune][seed=0] epoch=9 best_score=0.6780
+2026-03-15 13:28:11,754 No such comm target registered: SparkMonitor
+2026-03-15 13:28:11,757 No such comm target registered: SparkMonitor
+2026-03-15 13:28:14,189 No such comm target registered: SparkMonitor
+2026-03-15 13:28:14,194 No such comm target registered: SparkMonitor
+2026-03-15 13:28:15,182 No such comm target registered: SparkMonitor
+2026-03-15 13:28:15,677 No such comm target registered: SparkMonitor
+2026-03-16 08:15:40,721 No such comm target registered: SparkMonitor
+2026-03-16 08:15:40,725 No such comm target registered: SparkMonitor
+2026-03-16 08:15:46,346 No such comm target registered: SparkMonitor
+2026-03-16 08:15:48,595 No such comm target registered: SparkMonitor
